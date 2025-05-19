@@ -21,7 +21,7 @@ Ranges of ASV score support are the following:
 - MIF: 3 to 9
 - CP: 5 to 11
 
-# Important reminder
+### Important reminder
 The B in icedata's revision means Beta, thus the undervolting tables are continuously being fine tuned to eliminate any instabilities. This is done after feedback to the developer(s). This means we cannot guarantee stability for 100% of devices just yet. Most of the work has revolved around guesswork, research and educated guesses, with uncertainty for the extreme ends of the ASV score spectrums. Obviously, the majority of devices are going to be of average scores which means the most accurate tuning will happen for them. As of CrownTrail v1.3 and v1.4, a lot of the instabilities reported by people have been resolved and cases of weirdness have dropped significantly - CT v1.2 wouldn't even boot for some. 
 
 However, if you encounter any issues, or want to help in plotting better undervolt tables, feedback to the developer(s) as always is highly encouraged.
